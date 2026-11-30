@@ -10,7 +10,7 @@ A responsive, minimal portfolio/resume website built with plain HTML and CSS.
 
 ### Option A: Personal site URL
 1. Create a **public** GitHub repository named `Sarvesh04042008.github.io`.
-2. Upload `index.html`, `Sarvesh_Gopinath_Software_Developer_Resume.pdf`, and `README.md` to the repository root.
+2. Upload `index.html`, `Sarvesh_Gopinath_Developer_Resume.pdf`, and `README.md` to the repository root.
 3. Open **Settings → Pages**.
 4. Under **Build and deployment**, choose **Deploy from a branch**.
 5. Select branch **main** and folder **/(root)**, then save.
