@@ -20,4 +20,4 @@ A responsive, minimal portfolio/resume website built with plain HTML and CSS.
 Check your contact details and project descriptions. Both projects are marked **In progress**. No unverified internship or certification is listed.
 
 ## Update the resume
-Replace the PDF in this repository with your updated PDF, keeping the same filename so the View Resume and Download PDF links continue to work.
+Replace the PDF in this repository with your updated PDF, keeping the same filename so the View Resume and Download PDF links continue to work.Updated portfolio deployment.
