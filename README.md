@@ -4,7 +4,7 @@ A responsive, minimal portfolio/resume website built with plain HTML and CSS.
 
 ## Files
 - `index.html` — portfolio website
-- `Sarvesh_Gopinath_Software_Developer_Resume.pdf` — PDF resume linked from the website
+- `Sarvesh_Gopinath_Developer_Resume.pdf` — PDF resume linked from the website
 
 ## Publish using GitHub Pages
 
