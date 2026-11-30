@@ -1,0 +1,5 @@
+Upload these two files to the ROOT of your GitHub Pages repository:
+- index.html (replaces the existing index.html)
+- Sarvesh_Gopinath_Developer_Resume_v2.pdf (new unique PDF filename)
+
+Commit both files to main. The View Resume and Download Resume buttons in the updated index.html now point to the new unique PDF filename, which avoids serving the previously cached PDF at the old URL.
