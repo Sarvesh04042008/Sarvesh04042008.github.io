@@ -1,0 +1,188 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Sarvesh Gopinath — Software Developer portfolio and resume">
+  <title>Sarvesh Gopinath — Software Developer</title>
+  <style>
+    :root {
+      --paper: #f7f8fa;
+      --surface: #ffffff;
+      --ink: #18212f;
+      --muted: #647184;
+      --line: #e2e6ec;
+      --navy: #183b63;
+      --navy-soft: #edf3f9;
+      --max: 980px;
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      background: var(--paper);
+      color: var(--ink);
+      font: 16px/1.65 Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    }
+    a { color: var(--navy); text-decoration-thickness: 1px; text-underline-offset: 3px; }
+    a:hover { text-decoration-thickness: 2px; }
+    .page { width: min(var(--max), calc(100% - 40px)); margin: 0 auto; }
+    header { border-bottom: 1px solid var(--line); background: rgba(255,255,255,.92); }
+    .nav {
+      min-height: 66px; display: flex; align-items: center;
+      justify-content: space-between; gap: 24px;
+    }
+    .wordmark { color: var(--ink); font-weight: 750; letter-spacing: -.03em; text-decoration: none; }
+    .navlinks { display: flex; gap: 23px; font-size: .9rem; }
+    .navlinks a { color: var(--muted); text-decoration: none; }
+    .navlinks a:hover { color: var(--navy); }
+    .intro { padding: 78px 0 58px; border-bottom: 1px solid var(--line); }
+    .kicker { color: var(--navy); font-size: .78rem; font-weight: 700; letter-spacing: .13em; text-transform: uppercase; }
+    h1 { font-size: clamp(2.5rem, 6vw, 4.35rem); letter-spacing: -.065em; line-height: 1.06; margin: 13px 0 16px; font-weight: 760; }
+    .lead { max-width: 690px; color: var(--muted); font-size: 1.08rem; margin: 0; }
+    .intro-meta { display: flex; flex-wrap: wrap; gap: 8px 22px; margin-top: 22px; color: var(--muted); font-size: .91rem; }
+    .actions { display: flex; flex-wrap: wrap; gap: 11px; margin-top: 28px; }
+    .button {
+      display: inline-block; padding: 10px 15px; border: 1px solid var(--navy);
+      border-radius: 5px; text-decoration: none; font-weight: 650; font-size: .91rem;
+    }
+    .button.primary { background: var(--navy); color: white; }
+    .button.secondary { color: var(--navy); background: transparent; }
+    .button:hover { opacity: .86; }
+    main { padding-bottom: 54px; }
+    section { display: grid; grid-template-columns: 185px 1fr; gap: 32px; padding: 34px 0; border-bottom: 1px solid var(--line); }
+    .section-label { color: var(--navy); font-size: .78rem; font-weight: 750; letter-spacing: .12em; text-transform: uppercase; padding-top: 5px; }
+    .section-content h2 { margin: 0 0 13px; font-size: 1.23rem; letter-spacing: -.025em; }
+    .section-content p { margin: 0 0 12px; color: var(--muted); }
+    .skills-list { display: flex; flex-wrap: wrap; gap: 8px; }
+    .skill { background: var(--surface); border: 1px solid var(--line); padding: 6px 10px; border-radius: 4px; font-size: .88rem; }
+    .project { padding: 0 0 22px; margin-bottom: 22px; border-bottom: 1px solid var(--line); }
+    .project:last-child { padding-bottom: 0; margin-bottom: 0; border: 0; }
+    .project-top { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; gap: 8px 15px; }
+    .project h3 { margin: 0; font-size: 1.04rem; }
+    .status { color: var(--muted); font-size: .8rem; white-space: nowrap; }
+    .project p { margin: 7px 0 9px; }
+    .tech { color: var(--navy); font-size: .85rem; }
+    .education-item { margin-bottom: 17px; }
+    .education-item:last-child { margin-bottom: 0; }
+    .education-item strong { display: block; }
+    .education-item span { color: var(--muted); font-size: .93rem; }
+    .contact-links { display: flex; flex-wrap: wrap; gap: 12px 20px; }
+    footer { border-top: 1px solid var(--line); padding: 22px 0 30px; color: var(--muted); font-size: .85rem; }
+    @media (max-width: 680px) {
+      .page { width: min(100% - 32px, var(--max)); }
+      .nav { align-items: flex-start; flex-direction: column; padding: 15px 0; gap: 8px; }
+      .navlinks { flex-wrap: wrap; gap: 9px 17px; }
+      .intro { padding: 55px 0 42px; }
+      section { grid-template-columns: 1fr; gap: 10px; padding: 27px 0; }
+      .section-label { padding: 0; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <nav class="page nav" aria-label="Main navigation">
+      <a class="wordmark" href="#top">Sarvesh Gopinath</a>
+      <div class="navlinks">
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#education">Education</a>
+        <a href="#contact">Contact</a>
+      </div>
+    </nav>
+  </header>
+
+  <div class="page" id="top">
+    <div class="intro">
+      <div class="kicker">Software Developer · Student</div>
+      <h1>Hi, I'm Sarvesh.</h1>
+      <p class="lead">I’m pursuing a B.Tech in Artificial Intelligence and Data Science. I’m interested in software development, problem-solving and building practical applications while strengthening my fundamentals in programming and computer science.</p>
+      <div class="intro-meta">
+        <span>Coimbatore, India</span>
+        <span>SKCET</span>
+        <span>CGPA: 8.83 / 10</span>
+      </div>
+      <div class="actions">
+        <a class="button primary" href="Sarvesh_Gopinath_Software_Developer_Resume.pdf" target="_blank" rel="noopener">View resume</a>
+        <a class="button secondary" href="Sarvesh_Gopinath_Software_Developer_Resume.pdf" download>Download PDF</a>
+      </div>
+    </div>
+
+    <main>
+      <section id="about">
+        <div class="section-label">01 / About</div>
+        <div class="section-content">
+          <h2>A little about me</h2>
+          <p>I’m a student at Sri Krishna College of Engineering and Technology, building a foundation in programming, data structures, databases and software development. I enjoy learning by working through technical problems and developing projects that connect software with real-world use cases.</p>
+        </div>
+      </section>
+
+      <section id="skills">
+        <div class="section-label">02 / Skills</div>
+        <div class="section-content">
+          <h2>Technical skills</h2>
+          <div class="skills-list">
+            <span class="skill">C</span><span class="skill">C++</span><span class="skill">Python</span><span class="skill">Java</span>
+            <span class="skill">HTML</span><span class="skill">CSS</span><span class="skill">SQL</span><span class="skill">MySQL</span>
+            <span class="skill">Data Structures &amp; Algorithms</span><span class="skill">FastAPI</span><span class="skill">OpenCV</span>
+            <span class="skill">Git</span><span class="skill">GitHub</span>
+          </div>
+        </div>
+      </section>
+
+      <section id="projects">
+        <div class="section-label">03 / Projects</div>
+        <div class="section-content">
+          <article class="project">
+            <div class="project-top">
+              <h3>Thermal Intelligence</h3>
+              <span class="status">In progress</span>
+            </div>
+            <p>Developing a geospatial intelligence system to help detect and classify industrial fires and persistent thermal sources using satellite thermal-anomaly data and location context.</p>
+            <div class="tech">Python · FastAPI · React · PostGIS · NASA FIRMS</div>
+          </article>
+          <article class="project">
+            <div class="project-top">
+              <h3>Driver Drowsiness Detection System</h3>
+              <span class="status">In progress</span>
+            </div>
+            <p>Building a real-time, camera-based system to identify signs of driver drowsiness using facial landmarks, eye and mouth analysis, head-pose checks and event logging.</p>
+            <div class="tech">Python · OpenCV · MediaPipe</div>
+          </article>
+        </div>
+      </section>
+
+      <section id="education">
+        <div class="section-label">04 / Education</div>
+        <div class="section-content">
+          <div class="education-item">
+            <strong>Sri Krishna College of Engineering and Technology</strong>
+            <span>B.Tech, Artificial Intelligence and Data Science · 2026–2029</span><br>
+            <span>Current CGPA: 8.83 / 10</span>
+          </div>
+          <div class="education-item">
+            <strong>Adhiyaman Matric Higher Secondary School</strong>
+            <span>School education</span>
+          </div>
+        </div>
+      </section>
+
+      <section id="contact">
+        <div class="section-label">05 / Contact</div>
+        <div class="section-content">
+          <h2>Get in touch</h2>
+          <div class="contact-links">
+            <a href="mailto:sarv.04042008@gmail.com">Email</a>
+            <a href="tel:+919123597409">+91 9123597409</a>
+            <a href="https://www.linkedin.com/in/sarvesh-g-186a0837b/" target="_blank" rel="noopener">LinkedIn</a>
+            <a href="https://github.com/Sarvesh04042008" target="_blank" rel="noopener">GitHub</a>
+          </div>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <footer><div class="page">© 2026 Sarvesh Gopinath</div></footer>
+</body>
+</html>
